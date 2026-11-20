@@ -427,3 +427,63 @@ a:hover { color: var(--moss); }
   a { color: #000; text-decoration: none; }
   .section { padding-block: 1.2rem; }
 }
+
+/* ---------- Foto's ---------- */
+figure { margin: 0; }
+
+.fig {
+  border: 1px solid var(--line);
+  background: var(--paper-deep);
+  overflow: hidden;
+}
+
+.fig img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(0.92);
+}
+
+.band {
+  margin-top: clamp(2rem, 6vw, 4rem);
+  aspect-ratio: 21 / 9;
+  max-height: 62vh;
+}
+
+.about-wrap {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: start;
+}
+
+.portrait { aspect-ratio: 3 / 4; max-width: 22rem; }
+
+@media (max-width: 50em) {
+  .about-wrap { grid-template-columns: 1fr; }
+  .portrait { max-width: 17rem; }
+}
+
+.method--photo { grid-template-columns: 4.5rem 1fr minmax(11rem, 15rem); }
+.method__fig { aspect-ratio: 4 / 3; align-self: start; }
+
+@media (max-width: 30em) {
+  .method--photo { grid-template-columns: 1fr; }
+  .method__fig { max-width: 16rem; }
+}
+
+.duo {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: start;
+}
+
+.lezing__fig { aspect-ratio: 1090 / 1536; max-width: 19rem; }
+
+.contact__fig { aspect-ratio: 4 / 3; margin-bottom: 1.5rem; }
+
+@media (max-width: 50em) {
+  .duo { grid-template-columns: 1fr; }
+}
