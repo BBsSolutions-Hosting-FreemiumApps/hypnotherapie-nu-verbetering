@@ -2,7 +2,7 @@
 
 Verbeterde conceptdemo van hypnotherapie.nu, naast de eerste versie in hypnotherapie-nu. Dezelfde exacte teksten als het origineel, met een editorial herontwerp en technische verbeteringen. Bewust los van de standaard werkwijze (geen AGENTS.md/BEM-verplichting): experimentele variant.
 
-**Live (na Pages):** https://bbssolutions-hosting-freemiumapps.github.io/hypnotherapie-nu-verbetering/
+**Live (na Pages):** https://nynke01.bbss.pro/
 
 ## Ontwerp: minder AI, meer blad
 - Warm papier-inkt palet (creme, inkt, mosgroen), serif-typografie vanaf het systeem (geen webfonts te laden).
