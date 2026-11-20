@@ -458,7 +458,7 @@ figure { margin: 0; }
   align-items: start;
 }
 
-.portrait { aspect-ratio: 3 / 4; max-width: 18rem; }
+.portrait { aspect-ratio: 3 / 4; max-width: 14rem; }
 
 .portrait__link { display: block; height: 100%; }
 .portrait__link img { transition: filter 0.25s ease; }
@@ -467,8 +467,11 @@ figure { margin: 0; }
 
 @media (max-width: 50em) {
   .about-wrap { grid-template-columns: 1fr; }
-  .portrait { max-width: 14rem; }
+  .portrait { max-width: 11rem; }
 }
+
+.event-address { margin-top: 1.4rem; }
+.event-address__link { font-style: italic; }
 
 .method--photo { grid-template-columns: 4.5rem 1fr minmax(11rem, 15rem); }
 .method__fig { aspect-ratio: 4 / 3; align-self: start; }
@@ -485,7 +488,7 @@ figure { margin: 0; }
   align-items: start;
 }
 
-.lezing__fig { aspect-ratio: 1090 / 1536; max-width: 19rem; }
+.lezing__fig { aspect-ratio: 720 / 960; max-width: 19rem; }
 
 @media (max-width: 50em) {
   .duo { grid-template-columns: 1fr; }
