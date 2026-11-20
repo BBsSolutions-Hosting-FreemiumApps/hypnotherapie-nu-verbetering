@@ -115,7 +115,9 @@
         <p class="anim anim--4"><a class="cta" href="#contact">Maak kennis</a></p>
       </div>
       <figure class="fig band">
-        <img src="images/quantum-aarde.jpg" alt="De aarde omgeven door een netwerk van lichtbanen" loading="lazy" decoding="async">
+        <a class="fig__zoom" href="#foto-hero">
+          <img src="images/quantum-aarde.jpg" alt="De aarde omgeven door een netwerk van lichtbanen" loading="lazy" decoding="async">
+        </a>
       </figure>
     </section>
 
@@ -176,7 +178,7 @@
           <p>Kortom, Niets is onmogelijk, en je kan en bent veel meer dan je denkt. Zoals je ook met medische zaken en allergieën veel kunt bereiken wat we niet voor mogelijk achten. En ik vind het fantastisch om dit met jou te doen, en jou reisleider te zijn.</p>
         </div>
         <figure class="fig portrait">
-          <a class="portrait__link" href="images/nynke-muntendam.png" target="_blank" rel="noopener">
+          <a class="fig__zoom" href="#foto-nynke">
             <img src="images/nynke-muntendam.png" alt="Nynke Muntendam" width="484" height="577" loading="lazy" decoding="async">
           </a>
         </figure>
@@ -202,7 +204,9 @@
               <p>Kies je voor een traject van hypnose of coaching? 3 tot 5 keer is meestal voldoende.</p>
             </div>
             <figure class="fig method__fig">
-              <img src="images/trap-naar-binnen.jpg" alt="Wenteltrap in de praktijk" width="1536" height="1024" loading="lazy" decoding="async">
+              <a class="fig__zoom" href="#foto-hypnose">
+                <img src="images/trap-naar-binnen.jpg" alt="Wenteltrap in de praktijk" width="1536" height="1024" loading="lazy" decoding="async">
+              </a>
             </figure>
           </li>
           <li class="method method--photo">
@@ -211,7 +215,9 @@
               <p>Quantum hypnose is in de wereld gezet door Dolorus Cannon. Dit is een diepe trance ervaring die “Het is een diepe hypnose regressie reis van je bewustzijn die je helpt door middel van het loslaten van oude pijn en ballast. Door contact te maken met je Hoger Zelf kun je inzichten verschaffen en jezelf healen”.</p>
             </div>
             <figure class="fig method__fig">
-              <img src="images/quantum-hypnose.jpg" alt="Collage van embryo, sterrennevels, cellen en spiralen" width="564" height="741" loading="lazy" decoding="async">
+              <a class="fig__zoom" href="#foto-quantum">
+                <img src="images/quantum-hypnose.jpg" alt="Collage van embryo, sterrennevels, cellen en spiralen" width="564" height="741" loading="lazy" decoding="async">
+              </a>
             </figure>
           </li>
           <li class="method method--photo">
@@ -220,7 +226,9 @@
               <p>Wanneer er problemen zijn van kinderen, begin ik bij de ouders om hier dingen te veranderen die nodig zijn voor de oplossing voor het kind. En daarna, werk ik met kinderen en jongeren zelf. Deze techniek komt van Nextgeneration Kids.</p>
             </div>
             <figure class="fig method__fig">
-              <img src="images/kinder-hypnose.jpg" alt="Jongen met zijn ouders op de achtergrond" width="1536" height="1024" loading="lazy" decoding="async">
+              <a class="fig__zoom" href="#foto-kinder">
+                <img src="images/kinder-hypnose.jpg" alt="Jongen met zijn ouders op de achtergrond" width="1536" height="1024" loading="lazy" decoding="async">
+              </a>
             </figure>
           </li>
         </ol>
@@ -274,7 +282,9 @@
           <p class="event-address">Locatie: <a class="event-address__link" href="https://www.google.com/maps/search/?api=1&amp;query=Hypnotherapie+Praktijk+Nynke+Muntendam,+Papiermolenlaan+3,+9469+TB+Schipborg" target="_blank" rel="noopener">Papiermolenlaan 3-15, 9469 TB 48 Schipborg</a></p>
         </div>
         <figure class="fig lezing__fig">
-          <img src="images/events.jpg" alt="Programma lezingen en workshops, december 2026 tot en met maart 2027" width="720" height="960" loading="lazy" decoding="async">
+          <a class="fig__zoom" href="#foto-events">
+            <img src="images/events.jpg" alt="Programma lezingen en workshops, december 2026 tot en met maart 2027" width="720" height="960" loading="lazy" decoding="async">
+          </a>
         </figure>
         </div>
       </div>
@@ -338,5 +348,85 @@
     </div>
   </footer>
   <!-- footer:end -->
+
+  <!-- Lightboxen: puur CSS (:target), nul JavaScript -->
+  <div class="lightbox" id="foto-hero" role="dialog" aria-label="Vergrote foto">
+    <a class="lightbox__backdrop" href="#hero" aria-label="Sluiten"></a>
+    <figure class="lightbox__card">
+      <img src="images/quantum-aarde.jpg" alt="De aarde omgeven door een netwerk van lichtbanen" width="640" height="480" loading="lazy" decoding="async">
+      <figcaption class="lightbox__bar">
+        <span>De aarde omgeven door een netwerk van lichtbanen</span>
+        <span class="lightbox__actions">
+          <a class="lightbox__action" href="images/quantum-aarde.jpg" target="_blank" rel="noopener">Foto delen</a>
+          <a class="lightbox__action" href="#hero">Sluiten</a>
+        </span>
+      </figcaption>
+    </figure>
+  </div>
+  <div class="lightbox" id="foto-nynke" role="dialog" aria-label="Vergrote foto">
+    <a class="lightbox__backdrop" href="#over" aria-label="Sluiten"></a>
+    <figure class="lightbox__card">
+      <img src="images/nynke-muntendam.png" alt="Nynke Muntendam" width="484" height="577" loading="lazy" decoding="async">
+      <figcaption class="lightbox__bar">
+        <span>Nynke Muntendam</span>
+        <span class="lightbox__actions">
+          <a class="lightbox__action" href="images/nynke-muntendam.png" target="_blank" rel="noopener">Foto delen</a>
+          <a class="lightbox__action" href="#over">Sluiten</a>
+        </span>
+      </figcaption>
+    </figure>
+  </div>
+  <div class="lightbox" id="foto-hypnose" role="dialog" aria-label="Vergrote foto">
+    <a class="lightbox__backdrop" href="#werkwijze" aria-label="Sluiten"></a>
+    <figure class="lightbox__card">
+      <img src="images/trap-naar-binnen.jpg" alt="Wenteltrap in de praktijk" width="1536" height="1024" loading="lazy" decoding="async">
+      <figcaption class="lightbox__bar">
+        <span>Wenteltrap in de praktijk</span>
+        <span class="lightbox__actions">
+          <a class="lightbox__action" href="images/trap-naar-binnen.jpg" target="_blank" rel="noopener">Foto delen</a>
+          <a class="lightbox__action" href="#werkwijze">Sluiten</a>
+        </span>
+      </figcaption>
+    </figure>
+  </div>
+  <div class="lightbox" id="foto-quantum" role="dialog" aria-label="Vergrote foto">
+    <a class="lightbox__backdrop" href="#werkwijze" aria-label="Sluiten"></a>
+    <figure class="lightbox__card">
+      <img src="images/quantum-hypnose.jpg" alt="Collage van embryo, sterrennevels, cellen en spiralen" width="564" height="741" loading="lazy" decoding="async">
+      <figcaption class="lightbox__bar">
+        <span>Collage van embryo, sterrennevels, cellen en spiralen</span>
+        <span class="lightbox__actions">
+          <a class="lightbox__action" href="images/quantum-hypnose.jpg" target="_blank" rel="noopener">Foto delen</a>
+          <a class="lightbox__action" href="#werkwijze">Sluiten</a>
+        </span>
+      </figcaption>
+    </figure>
+  </div>
+  <div class="lightbox" id="foto-kinder" role="dialog" aria-label="Vergrote foto">
+    <a class="lightbox__backdrop" href="#werkwijze" aria-label="Sluiten"></a>
+    <figure class="lightbox__card">
+      <img src="images/kinder-hypnose.jpg" alt="Jongen met zijn ouders op de achtergrond" width="1536" height="1024" loading="lazy" decoding="async">
+      <figcaption class="lightbox__bar">
+        <span>Jongen met zijn ouders op de achtergrond</span>
+        <span class="lightbox__actions">
+          <a class="lightbox__action" href="images/kinder-hypnose.jpg" target="_blank" rel="noopener">Foto delen</a>
+          <a class="lightbox__action" href="#werkwijze">Sluiten</a>
+        </span>
+      </figcaption>
+    </figure>
+  </div>
+  <div class="lightbox" id="foto-events" role="dialog" aria-label="Vergrote foto">
+    <a class="lightbox__backdrop" href="#lezingen" aria-label="Sluiten"></a>
+    <figure class="lightbox__card">
+      <img src="images/events.jpg" alt="Programma lezingen en workshops, december 2026 tot en met maart 2027" width="720" height="960" loading="lazy" decoding="async">
+      <figcaption class="lightbox__bar">
+        <span>Programma lezingen en workshops, december 2026 tot en met maart 2027</span>
+        <span class="lightbox__actions">
+          <a class="lightbox__action" href="images/events.jpg" target="_blank" rel="noopener">Foto delen</a>
+          <a class="lightbox__action" href="#lezingen">Sluiten</a>
+        </span>
+      </figcaption>
+    </figure>
+  </div>
 </body>
 </html>

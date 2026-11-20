@@ -446,9 +446,9 @@ figure { margin: 0; }
 }
 
 .band {
-  margin-top: clamp(2rem, 6vw, 4rem);
+  margin: clamp(2rem, 6vw, 4rem) auto 0;
   aspect-ratio: 21 / 9;
-  max-height: 62vh;
+  width: min(88vw, 44rem);
 }
 
 .about-wrap {
@@ -460,10 +460,10 @@ figure { margin: 0; }
 
 .portrait { aspect-ratio: 3 / 4; max-width: 14rem; }
 
-.portrait__link { display: block; height: 100%; }
-.portrait__link img { transition: filter 0.25s ease; }
-.portrait__link:hover img,
-.portrait__link:focus-visible img { filter: saturate(1); }
+.fig__zoom { display: block; height: 100%; cursor: zoom-in; }
+.fig__zoom img { transition: filter 0.25s ease, transform 0.25s ease; }
+.fig__zoom:hover img,
+.fig__zoom:focus-visible img { filter: saturate(1); transform: scale(1.02); }
 
 @media (max-width: 50em) {
   .about-wrap { grid-template-columns: 1fr; }
@@ -493,3 +493,56 @@ figure { margin: 0; }
 @media (max-width: 50em) {
   .duo { grid-template-columns: 1fr; }
 }
+
+/* ---------- Lightbox: puur CSS (:target), nul JavaScript ---------- */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(1rem, 4vw, 2.5rem);
+}
+.lightbox:target { display: flex; }
+
+.lightbox__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(14, 12, 9, 0.88);
+}
+
+.lightbox__card {
+  position: relative;
+  margin: 0;
+  max-width: min(60rem, 94vw);
+  background: var(--paper);
+  border: 1px solid var(--line-strong);
+  box-shadow: 0 2rem 4rem rgba(0, 0, 0, 0.45);
+}
+
+.lightbox__card img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: min(70vh, 40rem);
+  object-fit: contain;
+}
+
+.lightbox__bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.4rem 1.5rem;
+  padding: 0.7rem 1rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.9rem;
+  font-style: italic;
+  color: var(--ink-soft);
+}
+
+.lightbox__actions { display: inline-flex; gap: 1.25rem; font-style: normal; }
+.lightbox__action { color: var(--moss-deep); }
+.lightbox__action:hover { color: var(--moss); }
