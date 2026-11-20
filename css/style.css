@@ -1,0 +1,429 @@
+/* ==========================================================
+   Hypnotherapie — verbeterde conceptdemo
+   Editorial paper & ink design. Nul JavaScript, nul webfonts,
+   nul afbeeldingen: alles zit in deze ene stylesheet.
+   ========================================================== */
+
+:root {
+  color-scheme: light dark;
+
+  --paper: #f7f2e9;
+  --paper-deep: #efe7d8;
+  --ink: #221e19;
+  --ink-soft: #5f574a;
+  --moss: #4e5d43;
+  --moss-deep: #3a4634;
+  --wheat: #e8dcc0;
+  --line: rgba(34, 30, 25, 0.16);
+  --line-strong: rgba(34, 30, 25, 0.42);
+
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+
+  --container: 66rem;
+  --gutter: clamp(1.25rem, 6vw, 4rem);
+  --section: clamp(4.5rem, 10vw, 8rem);
+
+  --shadow-none: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #17140f;
+    --paper-deep: #201c16;
+    --ink: #ece5d6;
+    --ink-soft: #a89f8c;
+    --moss: #9db088;
+    --moss-deep: #b3c49e;
+    --wheat: #2a2418;
+    --line: rgba(236, 229, 214, 0.16);
+    --line-strong: rgba(236, 229, 214, 0.45);
+  }
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+::selection { background: var(--wheat); color: var(--ink); }
+
+a { color: var(--moss-deep); text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+a:hover { color: var(--moss); }
+
+:focus-visible {
+  outline: 2px solid var(--moss);
+  outline-offset: 3px;
+  border-radius: 1px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -100vw;
+  top: 0.75rem;
+  z-index: 50;
+  padding: 0.6em 1em;
+  background: var(--wheat);
+  color: var(--ink);
+  text-decoration: none;
+  border: 1px solid var(--line-strong);
+}
+.skip-link:focus { left: 0.75rem; }
+
+.container {
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+/* ---------- Notice ---------- */
+.notice {
+  background: var(--wheat);
+  color: var(--ink);
+  font-size: 0.85em;
+  text-align: center;
+  padding-block: 0.55em;
+  border-bottom: 1px solid var(--line);
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+
+.site-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 0.9rem;
+}
+
+.brand {
+  font-size: 1.05rem;
+  font-style: italic;
+  color: var(--ink);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.brand::before {
+  content: "◍ ";
+  color: var(--moss);
+  font-style: normal;
+}
+
+.site-nav { display: flex; align-items: center; gap: clamp(1rem, 3vw, 2.25rem); }
+
+.site-nav a:not(.cta) {
+  color: var(--ink-soft);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+.site-nav a:not(.cta):hover { color: var(--ink); }
+
+.cta {
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--line-strong);
+  padding-bottom: 0.2em;
+  white-space: nowrap;
+}
+.cta:hover { border-color: var(--moss); color: var(--moss-deep); }
+
+@media (max-width: 30em) {
+  .site-nav { gap: 0.9rem; }
+  .site-nav a:not(.cta) { font-size: 0.85rem; }
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  position: relative;
+  padding-block: clamp(5rem, 14vw, 9.5rem) clamp(4rem, 10vw, 7rem);
+  overflow: hidden;
+}
+
+.hero__kicker {
+  margin: 0 0 1.4rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--moss-deep);
+}
+
+.hero__title {
+  margin: 0;
+  font-size: clamp(2.9rem, 9vw, 5.6rem);
+  line-height: 1.02;
+  letter-spacing: -0.015em;
+  font-weight: 500;
+  max-width: 14ch;
+}
+
+.hero__lede {
+  margin: 1.6rem 0 2.4rem;
+  max-width: 34rem;
+  font-size: clamp(1.05rem, 2.4vw, 1.25rem);
+  color: var(--ink-soft);
+}
+
+.hero__halo {
+  position: absolute;
+  right: clamp(-9rem, -4vw, -9rem);
+  top: 50%;
+  translate: 0 -50%;
+  width: clamp(16rem, 34vw, 30rem);
+  height: auto;
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.hero > .container { position: relative; }
+
+.anim { opacity: 0; animation: rise 0.7s ease-out forwards; }
+.anim--2 { animation-delay: 0.1s; }
+.anim--3 { animation-delay: 0.2s; }
+.anim--4 { animation-delay: 0.3s; }
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* ---------- Secties ---------- */
+.section { padding-block: var(--section); }
+.section--deep { background: var(--paper-deep); }
+
+.sec-head {
+  display: flex;
+  align-items: baseline;
+  gap: 1.25rem;
+  margin-bottom: clamp(2rem, 5vw, 3.25rem);
+}
+
+.sec-no {
+  margin: 0;
+  font-size: 0.85rem;
+  letter-spacing: 0.18em;
+  color: var(--moss-deep);
+}
+
+.sec-rule { flex: 1; border-top: 1px solid var(--line); align-self: center; }
+
+.section__title {
+  margin: 0;
+  font-size: clamp(1.7rem, 4vw, 2.4rem);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+@media (max-width: 40em) {
+  .sec-head { flex-wrap: wrap; gap: 0.6rem; }
+  .sec-rule { display: none; }
+}
+
+/* ---------- Diensten: drie zuilen met hairlines ---------- */
+.cols {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+}
+
+@media (max-width: 56em) { .cols { grid-template-columns: 1fr; gap: 2.5rem; } }
+
+.service h3 {
+  margin: 0 0 0.9rem;
+  font-size: 1.12rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.service h3::before {
+  content: "— ";
+  color: var(--moss);
+}
+
+.service ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.service li {
+  padding-block: 0.45em;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink-soft);
+}
+.service li:last-child { border-bottom: 0; }
+
+.service p { color: var(--ink-soft); margin: 0 0 0.75rem; }
+
+/* ---------- Proza (Over, Autisme, Lezingen) ---------- */
+.prose { max-width: 46rem; }
+.prose p { margin: 0 0 1.2rem; color: var(--ink-soft); }
+.prose p:first-of-type { color: var(--ink); font-style: italic; }
+
+.prose--bio p:first-of-type::first-letter {
+  float: left;
+  font-size: 3.4em;
+  line-height: 0.82;
+  padding-inline-end: 0.12em;
+  padding-top: 0.06em;
+  color: var(--moss-deep);
+}
+
+.lead-in {
+  margin: 0 0 1.5rem;
+  font-style: italic;
+  color: var(--moss-deep);
+}
+
+/* ---------- Werkwijze: genummerde methode ---------- */
+.methods { margin: 0; padding: 0; list-style: none; counter-reset: methode; }
+
+.method {
+  counter-increment: methode;
+  display: grid;
+  grid-template-columns: 4.5rem 1fr;
+  gap: 1.25rem;
+  padding-block: clamp(1.5rem, 3.5vw, 2.25rem);
+  border-top: 1px solid var(--line);
+}
+
+.method:last-child { border-bottom: 1px solid var(--line); }
+
+.method::before {
+  content: counter(methode, decimal-leading-zero) " /";
+  font-size: 0.95rem;
+  color: var(--moss-deep);
+  letter-spacing: 0.1em;
+  padding-top: 0.35em;
+}
+
+.method h3 { margin: 0 0 0.6rem; font-size: 1.25rem; font-weight: 600; }
+.method h3 small { display: block; font-size: 0.8rem; font-weight: 400; color: var(--moss-deep); margin-top: 0.3em; }
+.method p { margin: 0; color: var(--ink-soft); }
+.method p + p { margin-top: 0.8rem; }
+
+@media (max-width: 30em) {
+  .method { grid-template-columns: 1fr; gap: 0.35rem; }
+}
+
+.prijzen-list {
+  list-style: none;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  max-width: 34rem;
+}
+.prijzen-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding-block: 0.6em;
+  border-bottom: 1px solid var(--line);
+}
+
+/* ---------- FAQ ---------- */
+.faq { max-width: 46rem; }
+.faq details { border-bottom: 1px solid var(--line); }
+.faq summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: baseline;
+  padding-block: 1rem;
+  font-size: 1.08rem;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--moss-deep); font-size: 1.2em; line-height: 1; }
+.faq details[open] summary::after { content: "–"; }
+.faq p { margin: 0 0 1.1rem; color: var(--ink-soft); }
+.faq summary:hover { color: var(--moss-deep); }
+
+/* ---------- Contact ---------- */
+.contact { background: var(--paper-deep); }
+
+.contact-inner {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: clamp(2rem, 6vw, 5rem);
+  align-items: start;
+}
+
+@media (max-width: 56em) { .contact-inner { grid-template-columns: 1fr; } }
+
+.contact__mail {
+  display: inline-block;
+  font-size: clamp(1.4rem, 3.6vw, 2.1rem);
+  font-style: italic;
+  color: var(--moss-deep);
+  text-decoration: none;
+  border-bottom: 1px solid var(--line-strong);
+  margin: 0.9rem 0 1.4rem;
+  word-break: break-word;
+}
+.contact__mail:hover { color: var(--moss); }
+
+.contact__tel {
+  display: inline-block;
+  font-size: 1.15rem;
+  color: var(--ink);
+  text-decoration: none;
+  border: 1px solid var(--line-strong);
+  padding: 0.55em 1.1em;
+  margin-top: 0.5rem;
+}
+.contact__tel:hover { border-color: var(--moss); color: var(--moss-deep); }
+
+.contact-list { margin: 0; padding: 0; list-style: none; color: var(--ink-soft); }
+.contact-list li { padding-block: 0.55em; border-bottom: 1px solid var(--line); }
+.contact-list li:last-child { border-bottom: 0; }
+
+/* ---------- Footer ---------- */
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding-block: 2.2rem;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.site-footer__inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem 2rem; }
+.site-footer p { margin: 0; }
+
+/* ---------- Paginakop (404, privacy) ---------- */
+.page-head { padding-block: clamp(3.5rem, 9vw, 6rem) clamp(2rem, 5vw, 3rem); }
+.page-head h1 { margin: 0; font-size: clamp(2.2rem, 6vw, 3.4rem); font-weight: 500; line-height: 1.1; }
+
+/* ---------- Print ---------- */
+@media print {
+  .site-header, .site-nav, .notice, .hero__halo, .cta { display: none !important; }
+  body { background: #fff; color: #000; font-size: 11pt; }
+  a { color: #000; text-decoration: none; }
+  .section { padding-block: 1.2rem; }
+}

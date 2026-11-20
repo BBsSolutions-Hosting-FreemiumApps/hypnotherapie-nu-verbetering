@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bbssolutions-hosting-freemiumapps.github.io/hypnotherapie-nu-verbetering/sitemap.xml
