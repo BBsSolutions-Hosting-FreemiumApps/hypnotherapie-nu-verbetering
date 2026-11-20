@@ -33,7 +33,7 @@
     var nieuw = donker() ? "light" : "dark";
     root.setAttribute("data-theme", nieuw);
     try { localStorage.setItem("thema", nieuw); } catch (e) { /* privémodus: alleen nu onthouden */ }
-    if (meta) meta.setAttribute("content", nieuw === "dark" ? "##17140f" : "#f7f2e9");
+    if (meta) meta.setAttribute("content", nieuw === "dark" ? "#17140f" : "#f7f2e9");
     ververs();
   });
 })();
