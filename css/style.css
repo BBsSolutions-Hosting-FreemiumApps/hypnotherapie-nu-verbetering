@@ -27,7 +27,7 @@
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --paper: #17140f;
     --paper-deep: #201c16;
     --ink: #ece5d6;
@@ -39,6 +39,21 @@
     --line-strong: rgba(236, 229, 214, 0.45);
   }
 }
+
+/* expliciete keuze via de schakelaar (js/theme.js) */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #17140f;
+  --paper-deep: #201c16;
+  --ink: #ece5d6;
+  --ink-soft: #a89f8c;
+  --moss: #9db088;
+  --moss-deep: #b3c49e;
+  --wheat: #2a2418;
+  --line: rgba(236, 229, 214, 0.16);
+  --line-strong: rgba(236, 229, 214, 0.45);
+}
+:root[data-theme="light"] { color-scheme: light; }
 
 * { box-sizing: border-box; }
 
@@ -113,9 +128,10 @@ a:hover { color: var(--moss); }
 
 .site-header__inner {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
+  gap: 0.5rem 1rem;
   padding-block: 0.9rem;
 }
 
@@ -133,7 +149,7 @@ a:hover { color: var(--moss); }
   font-style: normal;
 }
 
-.site-nav { display: flex; align-items: center; gap: clamp(1rem, 3vw, 2.25rem); }
+.site-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem clamp(0.75rem, 2.5vw, 2.25rem); }
 
 .site-nav a:not(.cta) {
   color: var(--ink-soft);
@@ -153,6 +169,20 @@ a:hover { color: var(--moss); }
   white-space: nowrap;
 }
 .cta:hover { border-color: var(--moss); color: var(--moss-deep); }
+
+/* ---------- Donker/licht-schakelaar ---------- */
+.theme-toggle {
+  font: inherit;
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+  background: none;
+  border: 1px solid var(--line);
+  padding: 0.3em 0.75em;
+  border-radius: 1px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.theme-toggle:hover { color: var(--ink); border-color: var(--line-strong); }
 
 @media (max-width: 30em) {
   .site-nav { gap: 0.9rem; }

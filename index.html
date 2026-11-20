@@ -15,7 +15,8 @@
   <meta property="og:locale" content="nl_NL">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="css/style.css?v=2026-11-20c">
+  <script>try{var t=localStorage.getItem("thema");if(t==="dark"||t==="light"){document.documentElement.setAttribute("data-theme",t);}}catch(e){}</script>
+  <link rel="stylesheet" href="css/style.css?v=2026-11-20d">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -94,6 +95,7 @@
         <a href="#werkwijze">Werkwijze</a>
         <a class="cta" href="#contact">Contact</a>
       </nav>
+      <button class="theme-toggle" type="button" aria-pressed="false">Donker</button>
     </div>
   </header>
   <!-- header:end -->
@@ -428,6 +430,7 @@
       </figcaption>
     </figure>
   </div>
+  <script src="js/theme.js" defer></script>
   <script src="js/share.js" defer></script>
 </body>
 </html>
