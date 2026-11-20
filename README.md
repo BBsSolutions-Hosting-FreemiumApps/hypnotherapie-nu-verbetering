@@ -11,7 +11,7 @@ Verbeterde conceptdemo van hypnotherapie.nu, naast de eerste versie in hypnother
 - Nul JavaScript; FAQ als native details/summary; beweging alleen met prefers-reduced-motion-respect.
 
 ## Snelheid
-- Eén HTML + één CSS, geen webfonts, geen afbeeldingen, geen JS, geen CDN: vrijwel directeer eerste weergave.
+- Eén HTML + één CSS, geen webfonts, vijf foto's, geen webfonts, geen JS, geen CDN: vrijwel directeer eerste weergave.
 
 ## SEO/GEO
 - LocalBusiness + Person + FAQPage schema's; geo-coördinaten Schipborg (53.0718, 6.6683) in de structured data.
