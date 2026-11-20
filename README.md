@@ -8,10 +8,10 @@ Verbeterde conceptdemo van hypnotherapie.nu, naast de eerste versie in hypnother
 - Warm papier-inkt palet (creme, inkt, mosgroen), serif-typografie vanaf het systeem (geen webfonts te laden).
 - Genummerde secties (01-08), hairlines, drop cap in de bio, editorsfeer i.p.v. kaarten-grid.
 - ondersteunt automatisch light + dark (prefers-color-scheme), print-stijl inbegrepen.
-- Nul JavaScript; FAQ als native details/summary; beweging alleen met prefers-reduced-motion-respect.
+- Delen via het native deelmenu van het apparaat (js/share.js, Web Share API, valt terug op link/kopie); FAQ als native details/summary; beweging alleen met prefers-reduced-motion-respect.
 
 ## Snelheid
-- Eén HTML + één CSS, geen webfonts, vijf foto's, geen webfonts, geen JS, geen CDN: vrijwel directeer eerste weergave.
+- Eén HTML + één CSS + één miniscript (delen), geen webfonts, zes foto's, geen CDN: vrijwel directeer eerste weergave.
 
 ## SEO/GEO
 - LocalBusiness + Person + FAQPage schema's; geo-coördinaten Schipborg (53.0718, 6.6683) in de structured data.

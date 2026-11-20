@@ -1,7 +1,7 @@
 /* ==========================================================
    Hypnotherapie — verbeterde conceptdemo
-   Editorial paper & ink design. Nul JavaScript, nul webfonts.
-   Foto's staan in images/, vormgeving zit in deze stylesheet.
+   Editorial paper & ink design. Systeemfonts, geen frameworks;
+   delen in de lightbox via js/share.js (Web Share API).
    ========================================================== */
 
 :root {
@@ -546,3 +546,4 @@ figure { margin: 0; }
 .lightbox__actions { display: inline-flex; gap: 1.25rem; font-style: normal; }
 .lightbox__action { color: var(--moss-deep); }
 .lightbox__action:hover { color: var(--moss); }
+.lightbox__action--share.is-copied { color: var(--moss); }
